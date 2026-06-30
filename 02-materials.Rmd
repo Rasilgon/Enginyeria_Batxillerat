@@ -1,0 +1,73 @@
+# Ciència de Materials {#materials}
+
+La ciència de materials és la disciplina que estudia la relació entre l'estructura interna dels materials (atòmica i molecular) i les seves propietats observables. En l'enginyeria de Batxillerat, ens centrem en com aquestes propietats determinen el comportament dels components sota càrrega.
+
+## Propietats Mecàniques i Conceptes de Tensió
+
+Abans d'estudiar els assajos, cal definir les magnituds fonamentals:
+
+- **Esforç o Tensió ($\sigma$)**: És la força interna que actua per unitat de secció. Es mesura en Pascals ($Pa$) o $N/m^2$ (sovint $MPa$).
+  $$\sigma = \frac{F}{A_0}$$
+- **Deformació unitària ($\epsilon$)**: És l'allargament relatiu respecte la longitud inicial. És una magnitud adimensional.
+  $$\epsilon = \frac{\Delta L}{L_0} = \frac{L - L_0}{L_0}$$
+
+### Classificació de les Propietats
+1. **Ductilitat**: Capacitat d'allargar-se en forma de fils (ex: coure).
+2. **Mal·leabilitat**: Capacitat de deformar-se en làmines (ex: or).
+3. **Tenacitat**: Energia absorbida fins a la ruptura. És l'àrea total sota la corba $\sigma-\epsilon$.
+4. **Fragilitat**: Tendència a trencar-se sense avís ni deformació plàstica (ex: vidre, fosa blanca).
+5. **Resiliència**: Capacitat d'absorbir energia elàstica (xocs).
+
+---
+
+## L'Assaig de Tracció
+
+És l'assaig més important per conèixer el comportament d'un metall. Es realitza en una màquina universal que estira una proveta normalitzada a velocitat constant.
+
+### El Diagrama Esforç-Deformació
+Es divideix en diverses etapes clau:
+
+1. **Zona Elàstica (OA)**: El material recupera la seva forma. Segueix la **Llei de Hooke**:
+   $$\sigma = E \cdot \epsilon$$
+   $E$ és el **Mòdul de Young** (indica la rigidesa).
+2. **Zona de Cediment (B)**: El material comença a deformar-se plàsticament amb oscil·lacions en la tensió.
+3. **Zona de Plàstica (BC)**: Deformació permanent. La tensió puja fins a la **Resistència a la Tracció ($\sigma_u$)**.
+4. **Estricció (CD)**: La secció de la proveta disminueix localment (coll d'ampolla) fins a la ruptura final en el punt D.
+
+**Exemple de càlcul (PAU):**
+> Una proveta de $12 mm$ de diàmetre i $100 mm$ de distància entre marques experimenta una força de $25.000 N$. Si l'acer té un $E = 210 GPa$:
+> 
+> 1. Àrea: $A = \pi \cdot (0,006)^2 \approx 1,13 \cdot 10^{-4} m^2$.
+> 2. Tensió: $\sigma = 25.000 / 1,13 \cdot 10^{-4} \approx 221,2 MPa$.
+> 3. Allargament ($\Delta L$): $\Delta L = \frac{\sigma \cdot L_0}{E} = \frac{221,2 \cdot 10^6 \cdot 0,1}{210 \cdot 10^9} \approx 0,000105 m = 0,105 mm$.
+
+---
+
+## Assajos de Duresa i Resiliència
+
+### Duresa Brinell ($HB$)
+S'utilitza un penetrador esfèric. La duresa es defineix com la càrrega dividida per la superfície de l'empremta.
+$$HB = \frac{2F}{\pi D (D - \sqrt{D^2 - d^2})}$$
+**Condició d'assaig**: S'ha de complir que $0,25D < d < 0,5D$ per garantir que l'assaig és vàlid.
+
+### Assaig de Charpy (Resiliència $\rho$)
+Mesura la fragilitat d'un material davant d'un xoc. S'utilitza un pèndol que colpeja una proveta amb una osca.
+L'energia absorbida ($E_a$) és la diferència d'energia potencial:
+$$E_a = m \cdot g \cdot (h - h')$$
+La resiliència és l'energia per unitat de secció de l'osca ($S$):
+$$\rho = \frac{E_a}{S}$$
+
+---
+
+## Diagrama Ferro-Carboni i Tractaments Tèrmics
+
+El ferro pur és tou. En afegir-li carboni, creem aliatges: **Acers** ($<2\%$ C) i **Foses** ($>2\%$ C).
+
+### Constituents Principals
+- **Austenita**: Fase d'alta temperatura (Estructura FCC), pot dissoldre molt carboni.
+- **Martensita**: Fase extremadament dura que s'obté per refredament ràpid (**Tremp**).
+
+### Tractaments Tèrmics Clau
+1. **Tremp**: Escalfament fins a zona austenítica i refredament sobtat en aigua o oli. Augmenta duresa i fragilitat.
+2. **Reveniment**: Es fa després del tremp per reduir la fragilitat excessiva sense perdre molta duresa.
+3. **Recuita**: Refredament molt lent per eliminar tensions internes i estovar el material.

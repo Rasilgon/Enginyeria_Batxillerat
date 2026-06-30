@@ -1,0 +1,10 @@
+ Benvinguda i Introducció {-}
+Aquest llibre virtual ha estat dissenyat per a l'alumnat de Batxillerat que cursa la matèria de Tecnologia i Enginyeria. L'objectiu és oferir un suport per l'aprenentatge dels **sabers** del currículum actual de **Tecnologia i Enginyeria**, relacionant-los amb les **competències específiques** i amb la resolució d'exercicis pràctics basats en els models de l'examen de **PAU**.
+
+## Com fer servir aquest recurs?
+
+Cada capítol està estructurat de la següent manera:
+1. **Sabers**: Contingut teòric fonamental.
+2. **Competències**: Què s'espera que l'alumne sàpiga aplicar.
+3. **Exercicis PAU**: Problemes resolts o guiats amb fórmules clau.
+
